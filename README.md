@@ -2,7 +2,7 @@
 
 A 10-level arena shooter with boss fights for Windows. It's written in native C++17 with Direct3D 11 / Direct2D, and uses GPU bloom, procedural art and synthesized sound and music.
 
-**[⬇ Download Starfall-win64.zip](../../releases/latest)**
+**[▶ Play in your browser](https://kendaug21.github.io/Space_Shooter/play/)** · **[⬇ Download Starfall-win64.zip](../../releases/latest)** · [Website](https://kendaug21.github.io/Space_Shooter/)
 
 ![Starfall menu](screenshots/sf_menu.jpg)
 ![Starfall combat](screenshots/sf_level.jpg)
